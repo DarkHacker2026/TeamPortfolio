@@ -9,8 +9,8 @@
 
 | File | Contributed by | Purpose |
 |---|---|---|
-| `index.html` | Diya | Page structure and markup |
-| `styles.css` | Arihant | Theming, layout, and visual design |
+| `index.html` | Arihant | Page structure and markup |
+| `styles.css` | Diya | Theming, layout, and visual design |
 | `script.js` | Akarsh | All interactive behaviour |
 
 ---
@@ -60,6 +60,7 @@ python3 -m http.server 8080
 
 | | Diya | Arihant | Akarsh |
 |---|---|---|---|
+| **Name** | Diya | Arihant | Akarsh |
 | **Campus** | BITS Hyderabad | BITS Goa | BITS Hyderabad |
 | **Branch** | Maths and Computing | Computer Science | Maths and Computing |
 
