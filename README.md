@@ -1,9 +1,7 @@
 # WOAWLU — Team Portfolio
 
 > **Working On A Weekend Like Usual**  
-> Onboarding Assignment 2 · BITS Pilani
-
-A single-page team portfolio for WOAWLU — three BITS students exploring AI/ML, quantitative finance, and campus-side building. Built with pure HTML, CSS, and JavaScript. No frameworks, no build tools, no dependencies.
+> Team Introduction · Project 1 · Swecha PS1
 
 ---
 
@@ -11,9 +9,9 @@ A single-page team portfolio for WOAWLU — three BITS students exploring AI/ML,
 
 | File | Contributed by | Purpose |
 |---|---|---|
-| `index.html` | Member 1 | Page structure and markup |
-| `styles.css` | Member 2 | Theming, layout, and visual design |
-| `script.js` | Member 3 | All interactive behaviour |
+| `index.html` | Diya | Page structure and markup |
+| `styles.css` | Arihant | Theming, layout, and visual design |
+| `script.js` | Akarsh | All interactive behaviour |
 
 ---
 
@@ -56,20 +54,15 @@ python3 -m http.server 8080
 # visit http://localhost:8080
 ```
 
-## Deployment
-
-Drop the three files onto any static host — GitHub Pages, Netlify, Vercel, or Cloudflare Pages. No environment variables or server-side logic required.
-
 ---
 
 ## Team
 
-| | Member 1 | Member 2 | Member 3 |
+| | Diya | Arihant | Akarsh |
 |---|---|---|---|
-| **Name** | — | — | — |
-| **Campus** | — | — | — |
-| **Branch** | — | — | — |
+| **Campus** | BITS Hyderabad | BITS Goa | BITS Hyderabad |
+| **Branch** | Maths and Computing | Computer Science | Maths and Computing |
 
 ---
 
-*WOAWLU · BITS Pilani · Onboarding Assignment 2*
+*WOAWLU · Team Introduction · Project 1 · Swecha PS1*
